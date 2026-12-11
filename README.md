@@ -2,6 +2,10 @@
 
 Prosty sklep internetowy inspirowany marką Nike, stworzony w HTML, CSS i JavaScript.
 
+## Strona internetowa
+
+[Otwórz sklep NIKE-STORV](https://filipwierzbowski1-a11y.github.io/NIKE-STORV/)
+
 ## Uruchomienie
 
 Otwórz plik `index.html` w przeglądarce lub uruchom lokalny serwer:
